@@ -2,10 +2,10 @@ package SPCS3354;
 
 import java.io.PrintWriter;
 
-
  // Abstract base class for all bank accounts.
  // Stores owner name, account number, and balance.
  
+// BankAccount 
 public abstract class BankAccount {
 
     // -owner: String
