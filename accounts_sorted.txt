@@ -1,0 +1,4 @@
+Michelle Wang,200224,3333.3,savings,0.5
+James Bond,200304,1000.33,checking,20
+Tayer Smith,249843,132.87,checking,25
+David Jess,265334,225.7,checking,30

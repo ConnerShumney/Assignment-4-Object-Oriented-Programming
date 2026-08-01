@@ -1,3 +1,7 @@
+// Assignment 4 CS3354
+// Created by: Dori Almanza
+// Date: 07/31/2026
+
 package SPCS3354;
 
 import java.io.PrintWriter;
